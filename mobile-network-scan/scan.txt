@@ -1,0 +1,8 @@
+# Nmap 7.98 scan initiated Tue Mar 24 22:58:45 2026 as: /usr/lib/nmap/nmap --privileged -sS -sV -oN scan.txt 192.168.137.10
+Nmap scan report for 192.168.137.10
+Host is up (0.0017s latency).
+All 1000 scanned ports on 192.168.137.10 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Tue Mar 24 22:58:53 2026 -- 1 IP address (1 host up) scanned in 8.40 seconds
